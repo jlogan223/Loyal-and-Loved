@@ -7,6 +7,23 @@
 
 window.LNL_ARTICLES = [
   {
+    "id": "should-you-get-pet-christmas-puppy-kitten",
+    "title": "Should You Get a Pet for Christmas? What to Consider Before Buying a Puppy or Kitten in the UK",
+    "slug": "should-you-get-pet-christmas-puppy-kitten",
+    "category": "training-behaviour",
+    "excerpt": "Christmas impulse pet purchases often end badly. Discover critical questions to ask before getting a puppy or kitten this festive season.",
+    "author": "Loyal &amp; Loved Team",
+    "date": "2026-06-05",
+    "readTime": "8 min read",
+    "featured": false,
+    "heroImage": "images/articles/should-you-get-pet-christmas-puppy-kitten/hero.png",
+    "thumbnailImage": "images/articles/should-you-get-pet-christmas-puppy-kitten/hero.png",
+    "affiliateLinks": {},
+    "publishedAt": "2026-11-30T08:00:05.949Z",
+    "season": "winter"
+  },
+
+  {
     "id": "dog-friendly-christmas-new-year-cottage-breaks-uk-2026",
     "title": "Dog-Friendly Christmas & New Year Cottage Breaks UK 2026: Where to Book Early",
     "slug": "dog-friendly-christmas-new-year-cottage-breaks-uk-2026",
