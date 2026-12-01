@@ -7,6 +7,25 @@
 
 window.LNL_ARTICLES = [
   {
+    "id": "keeping-dogs-cats-warm-night-winter-uk-beds-blankets",
+    "title": "Keeping Dogs and Cats Warm at Night in Winter UK: Heated Beds, Thermal Blankets & Draught-Proofing",
+    "slug": "keeping-dogs-cats-warm-night-winter-uk-beds-blankets",
+    "category": "gear-tech",
+    "excerpt": "Complete guide to heated pads, self-warming beds, thermal blankets and draught-proofing to keep your pets cosy and safe during UK winters.",
+    "author": "Loyal &amp; Loved Team",
+    "date": "2026-10-14",
+    "readTime": "8 min read",
+    "featured": false,
+    "heroImage": "images/articles/keeping-dogs-cats-warm-night-winter-uk-beds-blankets/hero.png",
+    "thumbnailImage": "images/articles/keeping-dogs-cats-warm-night-winter-uk-beds-blankets/hero.png",
+    "affiliateLinks": {
+      "amazon-uk": ""
+    },
+    "publishedAt": "2026-12-01T08:00:05.944Z",
+    "season": "winter"
+  },
+
+  {
     "id": "should-you-get-pet-christmas-puppy-kitten",
     "title": "Should You Get a Pet for Christmas? What to Consider Before Buying a Puppy or Kitten in the UK",
     "slug": "should-you-get-pet-christmas-puppy-kitten",
