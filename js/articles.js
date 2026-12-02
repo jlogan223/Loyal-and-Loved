@@ -7,6 +7,25 @@
 
 window.LNL_ARTICLES = [
   {
+    "id": "best-dog-boots-uk-snow-ice-gritted-pavements",
+    "title": "Best Dog Boots UK 2026: Do Dogs Need Boots for Snow, Ice & Gritted Pavements?",
+    "slug": "best-dog-boots-uk-snow-ice-gritted-pavements",
+    "category": "gear-tech",
+    "excerpt": "Do dogs need winter boots? Our guide covers the best dog boots for UK snow and ice, which styles stay on, and how to stop your dog slipping on gritted pavements.",
+    "author": "Loyal &amp; Loved Team",
+    "date": "2026-10-14",
+    "readTime": "8 min read",
+    "featured": false,
+    "heroImage": "images/articles/best-dog-boots-uk-snow-ice-gritted-pavements/hero.png",
+    "thumbnailImage": "images/articles/best-dog-boots-uk-snow-ice-gritted-pavements/hero.png",
+    "affiliateLinks": {
+      "amazon-uk": ""
+    },
+    "publishedAt": "2026-12-02T08:00:05.690Z",
+    "season": "winter"
+  },
+
+  {
     "id": "keeping-dogs-cats-warm-night-winter-uk-beds-blankets",
     "title": "Keeping Dogs and Cats Warm at Night in Winter UK: Heated Beds, Thermal Blankets & Draught-Proofing",
     "slug": "keeping-dogs-cats-warm-night-winter-uk-beds-blankets",
