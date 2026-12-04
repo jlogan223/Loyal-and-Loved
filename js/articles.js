@@ -7,6 +7,25 @@
 
 window.LNL_ARTICLES = [
   {
+    "id": "best-cat-trees-climbing-frames-uk-2026",
+    "title": "Best Cat Trees and Climbing Frames UK 2026 - Small Flats to Multi-Cat Homes",
+    "slug": "best-cat-trees-climbing-frames-uk-2026",
+    "category": "gear-tech",
+    "excerpt": "Find the perfect cat tree for your home. Our guide covers small flats, large breeds, multi-cat households and Christmas gift ideas for 2026.",
+    "author": "Loyal &amp; Loved Team",
+    "date": "2026-11-22",
+    "readTime": "9 min read",
+    "featured": false,
+    "heroImage": "images/articles/best-cat-trees-climbing-frames-uk-2026/hero.png",
+    "thumbnailImage": "images/articles/best-cat-trees-climbing-frames-uk-2026/hero.png",
+    "affiliateLinks": {
+      "amazon-uk": ""
+    },
+    "publishedAt": "2026-12-04T08:00:05.367Z",
+    "season": "winter"
+  },
+
+  {
     "id": "best-dog-boots-uk-snow-ice-gritted-pavements",
     "title": "Best Dog Boots UK 2026: Do Dogs Need Boots for Snow, Ice & Gritted Pavements?",
     "slug": "best-dog-boots-uk-snow-ice-gritted-pavements",
