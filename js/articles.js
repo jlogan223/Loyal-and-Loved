@@ -7,6 +7,25 @@
 
 window.LNL_ARTICLES = [
   {
+    "id": "how-cold-too-cold-walk-dog-uk-winter-guide",
+    "title": "How Cold is Too Cold to Walk Your Dog? UK Winter Temperature Guide by Breed",
+    "slug": "how-cold-too-cold-walk-dog-uk-winter-guide",
+    "category": "health-vet-care",
+    "excerpt": "Find out safe winter walking temperatures for your dog breed and size. UK vet-backed guidance for keeping dogs warm during winter months.",
+    "author": "Loyal &amp; Loved Team",
+    "date": "2026-10-14",
+    "readTime": "8 min read",
+    "featured": false,
+    "heroImage": "images/articles/how-cold-too-cold-walk-dog-uk-winter-guide/hero.png",
+    "thumbnailImage": "images/articles/how-cold-too-cold-walk-dog-uk-winter-guide/hero.png",
+    "affiliateLinks": {
+      "amazon-uk": ""
+    },
+    "publishedAt": "2026-12-07T08:00:06.913Z",
+    "season": "winter"
+  },
+
+  {
     "id": "best-cat-trees-climbing-frames-uk-2026",
     "title": "Best Cat Trees and Climbing Frames UK 2026 - Small Flats to Multi-Cat Homes",
     "slug": "best-cat-trees-climbing-frames-uk-2026",
