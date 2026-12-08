@@ -7,6 +7,25 @@
 
 window.LNL_ARTICLES = [
   {
+    "id": "best-puppy-toys-uk-safe-chews-teething-puzzle",
+    "title": "Best Puppy Toys UK 2026 - Safe Chews, Teething Toys & Puzzle Toys",
+    "slug": "best-puppy-toys-uk-safe-chews-teething-puzzle",
+    "category": "gear-tech",
+    "excerpt": "Find the best safe puppy toys for teething, chewing and mental stimulation. Expert UK guide to Christmas gifts for new puppies.",
+    "author": "Loyal &amp; Loved Team",
+    "date": "2026-11-22",
+    "readTime": "9 min read",
+    "featured": false,
+    "heroImage": "images/articles/best-puppy-toys-uk-safe-chews-teething-puzzle/hero.png",
+    "thumbnailImage": "images/articles/best-puppy-toys-uk-safe-chews-teething-puzzle/hero.png",
+    "affiliateLinks": {
+      "amazon-uk": ""
+    },
+    "publishedAt": "2026-12-08T08:00:06.650Z",
+    "season": "winter"
+  },
+
+  {
     "id": "how-cold-too-cold-walk-dog-uk-winter-guide",
     "title": "How Cold is Too Cold to Walk Your Dog? UK Winter Temperature Guide by Breed",
     "slug": "how-cold-too-cold-walk-dog-uk-winter-guide",
