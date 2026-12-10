@@ -7,6 +7,25 @@
 
 window.LNL_ARTICLES = [
   {
+    "id": "christmas-gifts-pet-owners-uk-2026",
+    "title": "Best Christmas gifts for dog and cat lovers UK 2026",
+    "slug": "christmas-gifts-pet-owners-uk-2026",
+    "category": "gear-tech",
+    "excerpt": "Thoughtful Christmas gift ideas for pet owners in the UK. Tech gadgets, practical gear and luxury items for dog and cat lovers.",
+    "author": "Loyal &amp; Loved Team",
+    "date": "2026-11-22",
+    "readTime": "9 min read",
+    "featured": false,
+    "heroImage": "images/articles/christmas-gifts-pet-owners-uk-2026/hero.png",
+    "thumbnailImage": "images/articles/christmas-gifts-pet-owners-uk-2026/hero.png",
+    "affiliateLinks": {
+      "amazon-uk": ""
+    },
+    "publishedAt": "2026-12-10T08:00:07.916Z",
+    "season": "winter"
+  },
+
+  {
     "id": "best-puppy-toys-uk-safe-chews-teething-puzzle",
     "title": "Best Puppy Toys UK 2026 - Safe Chews, Teething Toys & Puzzle Toys",
     "slug": "best-puppy-toys-uk-safe-chews-teething-puzzle",
