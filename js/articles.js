@@ -7,6 +7,25 @@
 
 window.LNL_ARTICLES = [
   {
+    "id": "winter-diet-changes-dogs-cats-calories-joints-uk",
+    "title": "Should You Change Your Dog's or Cat's Diet in Winter? UK Pet Nutrition Guide",
+    "slug": "winter-diet-changes-dogs-cats-calories-joints-uk",
+    "category": "food-nutrition",
+    "excerpt": "Learn whether your dog or cat needs diet changes in winter, including calorie adjustments, joint support and essential vitamins for UK pets.",
+    "author": "Loyal &amp; Loved Team",
+    "date": "2026-10-14",
+    "readTime": "8 min read",
+    "featured": false,
+    "heroImage": "images/articles/winter-diet-changes-dogs-cats-calories-joints-uk/hero.png",
+    "thumbnailImage": "images/articles/winter-diet-changes-dogs-cats-calories-joints-uk/hero.png",
+    "affiliateLinks": {
+      "your-pet-nutrition": ""
+    },
+    "publishedAt": "2026-12-11T08:00:07.628Z",
+    "season": "winter"
+  },
+
+  {
     "id": "christmas-gifts-pet-owners-uk-2026",
     "title": "Best Christmas gifts for dog and cat lovers UK 2026",
     "slug": "christmas-gifts-pet-owners-uk-2026",
