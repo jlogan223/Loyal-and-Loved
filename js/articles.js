@@ -7,6 +7,23 @@
 
 window.LNL_ARTICLES = [
   {
+    "id": "my-dog-ate-chocolate-what-to-do-uk",
+    "title": "My Dog Ate Chocolate: What to Do Right Now (UK Guide)",
+    "slug": "my-dog-ate-chocolate-what-to-do-uk",
+    "category": "health-vet-care",
+    "excerpt": "Your dog has eaten chocolate. What to do in the next ten minutes, why you must not make them sick at home, and when it is an emergency.",
+    "author": "Loyal &amp; Loved Team",
+    "date": "2026-12-13",
+    "readTime": "9 min read",
+    "featured": false,
+    "heroImage": "images/articles/my-dog-ate-chocolate-what-to-do-uk/hero.png",
+    "thumbnailImage": "images/articles/my-dog-ate-chocolate-what-to-do-uk/hero.png",
+    "affiliateLinks": {},
+    "publishedAt": "2026-12-14T08:00:07.100Z",
+    "season": "winter"
+  },
+
+  {
     "id": "winter-diet-changes-dogs-cats-calories-joints-uk",
     "title": "Should You Change Your Dog's or Cat's Diet in Winter? UK Pet Nutrition Guide",
     "slug": "winter-diet-changes-dogs-cats-calories-joints-uk",
