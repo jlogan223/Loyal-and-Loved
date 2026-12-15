@@ -7,6 +7,25 @@
 
 window.LNL_ARTICLES = [
   {
+    "id": "leaving-cat-alone-overnight-christmas-uk",
+    "title": "Can You Leave a Cat Alone for a Night or Two? A Safe Plan for Christmas Visits",
+    "slug": "leaving-cat-alone-overnight-christmas-uk",
+    "category": "gear-tech",
+    "excerpt": "Away for a night or two over Christmas and a cattery feels like overkill? How to leave your cat safely, the kit that helps, and when not to.",
+    "author": "Loyal &amp; Loved Team",
+    "date": "2026-12-13",
+    "readTime": "9 min read",
+    "featured": false,
+    "heroImage": "images/articles/leaving-cat-alone-overnight-christmas-uk/hero.png",
+    "thumbnailImage": "images/articles/leaving-cat-alone-overnight-christmas-uk/hero.png",
+    "affiliateLinks": {
+      "amazon-uk": ""
+    },
+    "publishedAt": "2026-12-15T08:00:06.136Z",
+    "season": "winter"
+  },
+
+  {
     "id": "my-dog-ate-chocolate-what-to-do-uk",
     "title": "My Dog Ate Chocolate: What to Do Right Now (UK Guide)",
     "slug": "my-dog-ate-chocolate-what-to-do-uk",
