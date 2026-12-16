@@ -7,6 +7,25 @@
 
 window.LNL_ARTICLES = [
   {
+    "id": "christmas-visitors-anxious-dog-cat-uk",
+    "title": "Christmas Visitors and Anxious Pets: Keeping Your Dog or Cat Calm When the House Is Full",
+    "slug": "christmas-visitors-anxious-dog-cat-uk",
+    "category": "training-behaviour",
+    "excerpt": "Guests, noise, children and a changed routine. How to help a nervous dog or cat cope with a full house at Christmas.",
+    "author": "Loyal &amp; Loved Team",
+    "date": "2026-12-13",
+    "readTime": "9 min read",
+    "featured": false,
+    "heroImage": "images/articles/christmas-visitors-anxious-dog-cat-uk/hero.png",
+    "thumbnailImage": "images/articles/christmas-visitors-anxious-dog-cat-uk/hero.png",
+    "affiliateLinks": {
+      "amazon-uk": ""
+    },
+    "publishedAt": "2026-12-16T08:00:07.275Z",
+    "season": "winter"
+  },
+
+  {
     "id": "leaving-cat-alone-overnight-christmas-uk",
     "title": "Can You Leave a Cat Alone for a Night or Two? A Safe Plan for Christmas Visits",
     "slug": "leaving-cat-alone-overnight-christmas-uk",
