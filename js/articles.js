@@ -7,6 +7,23 @@
 
 window.LNL_ARTICLES = [
   {
+    "id": "christmas-vet-opening-hours-emergency-uk",
+    "title": "Vets Over Christmas and New Year: Out-of-Hours Care, Costs and What Counts as an Emergency",
+    "slug": "christmas-vet-opening-hours-emergency-uk",
+    "category": "health-vet-care",
+    "excerpt": "Most UK vets shut or run reduced hours over Christmas. Find your out-of-hours cover now, know what counts as an emergency, and what it costs.",
+    "author": "Loyal &amp; Loved Team",
+    "date": "2026-12-13",
+    "readTime": "9 min read",
+    "featured": false,
+    "heroImage": "images/articles/christmas-vet-opening-hours-emergency-uk/hero.png",
+    "thumbnailImage": "images/articles/christmas-vet-opening-hours-emergency-uk/hero.png",
+    "affiliateLinks": {},
+    "publishedAt": "2026-12-17T08:00:06.551Z",
+    "season": "winter"
+  },
+
+  {
     "id": "christmas-visitors-anxious-dog-cat-uk",
     "title": "Christmas Visitors and Anxious Pets: Keeping Your Dog or Cat Calm When the House Is Full",
     "slug": "christmas-visitors-anxious-dog-cat-uk",
