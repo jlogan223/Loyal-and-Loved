@@ -7,6 +7,25 @@
 
 window.LNL_ARTICLES = [
   {
+    "id": "staying-with-family-christmas-with-dog-uk",
+    "title": "Taking Your Dog to Family for Christmas: Travel, House Rules and Keeping the Peace",
+    "slug": "staying-with-family-christmas-with-dog-uk",
+    "category": "training-behaviour",
+    "excerpt": "Bringing your dog to someone else's house for Christmas? What to pack, how to settle them in, and how to keep both dog and hosts happy.",
+    "author": "Loyal &amp; Loved Team",
+    "date": "2026-12-13",
+    "readTime": "8 min read",
+    "featured": false,
+    "heroImage": "images/articles/staying-with-family-christmas-with-dog-uk/hero.png",
+    "thumbnailImage": "images/articles/staying-with-family-christmas-with-dog-uk/hero.png",
+    "affiliateLinks": {
+      "amazon-uk": ""
+    },
+    "publishedAt": "2026-12-18T08:00:06.158Z",
+    "season": "winter"
+  },
+
+  {
     "id": "christmas-vet-opening-hours-emergency-uk",
     "title": "Vets Over Christmas and New Year: Out-of-Hours Care, Costs and What Counts as an Emergency",
     "slug": "christmas-vet-opening-hours-emergency-uk",
