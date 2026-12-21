@@ -7,6 +7,25 @@
 
 window.LNL_ARTICLES = [
   {
+    "id": "dog-safe-christmas-treats-uk",
+    "title": "Dog-Safe Christmas Treats UK 2026: What Your Dog Can Have Instead of Chocolate",
+    "slug": "dog-safe-christmas-treats-uk",
+    "category": "food-nutrition",
+    "excerpt": "Your dog can join in without the chocolate. Dog-safe festive treats to buy, what they can have from Christmas dinner, and what they cannot.",
+    "author": "Loyal &amp; Loved Team",
+    "date": "2026-12-13",
+    "readTime": "8 min read",
+    "featured": false,
+    "heroImage": "images/articles/dog-safe-christmas-treats-uk/hero.png",
+    "thumbnailImage": "images/articles/dog-safe-christmas-treats-uk/hero.png",
+    "affiliateLinks": {
+      "amazon-uk": ""
+    },
+    "publishedAt": "2026-12-21T08:00:06.451Z",
+    "season": "winter"
+  },
+
+  {
     "id": "staying-with-family-christmas-with-dog-uk",
     "title": "Taking Your Dog to Family for Christmas: Travel, House Rules and Keeping the Peace",
     "slug": "staying-with-family-christmas-with-dog-uk",
