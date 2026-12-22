@@ -7,6 +7,23 @@
 
 window.LNL_ARTICLES = [
   {
+    "id": "new-year-resolutions-pet-owners-uk-2027",
+    "title": "New Year's Resolutions for Pet Owners 2027: Ten You Will Actually Keep",
+    "slug": "new-year-resolutions-pet-owners-uk-2027",
+    "category": "health-vet-care",
+    "excerpt": "Ten realistic New Year's resolutions for UK dog and cat owners, from more walks to checking your pet insurance, and how having a pet helps you keep yours.",
+    "author": "Loyal &amp; Loved Team",
+    "date": "2026-12-13",
+    "readTime": "8 min read",
+    "featured": false,
+    "heroImage": "images/articles/new-year-resolutions-pet-owners-uk-2027/hero.png",
+    "thumbnailImage": "images/articles/new-year-resolutions-pet-owners-uk-2027/hero.png",
+    "affiliateLinks": {},
+    "publishedAt": "2026-12-22T08:00:06.600Z",
+    "season": "winter"
+  },
+
+  {
     "id": "dog-safe-christmas-treats-uk",
     "title": "Dog-Safe Christmas Treats UK 2026: What Your Dog Can Have Instead of Chocolate",
     "slug": "dog-safe-christmas-treats-uk",
