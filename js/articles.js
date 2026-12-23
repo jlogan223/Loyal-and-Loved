@@ -7,6 +7,25 @@
 
 window.LNL_ARTICLES = [
   {
+    "id": "canicross-running-with-dogs-uk-beginners-guide-2027",
+    "title": "Canicross UK: A Beginner's Guide to Running with Your Dog in 2027",
+    "slug": "canicross-running-with-dogs-uk-beginners-guide-2027",
+    "category": "gear-tech",
+    "excerpt": "Learn how to start canicross with your dog safely. Essential kit, best breeds, training tips and building fitness for UK runners.",
+    "author": "Loyal &amp; Loved Team",
+    "date": "2026-10-14",
+    "readTime": "8 min read",
+    "featured": false,
+    "heroImage": "images/articles/canicross-running-with-dogs-uk-beginners-guide-2027/hero.png",
+    "thumbnailImage": "images/articles/canicross-running-with-dogs-uk-beginners-guide-2027/hero.png",
+    "affiliateLinks": {
+      "amazon-uk": ""
+    },
+    "publishedAt": "2026-12-23T08:00:06.283Z",
+    "season": "winter"
+  },
+
+  {
     "id": "new-year-resolutions-pet-owners-uk-2027",
     "title": "New Year's Resolutions for Pet Owners 2027: Ten You Will Actually Keep",
     "slug": "new-year-resolutions-pet-owners-uk-2027",
