@@ -7,6 +7,25 @@
 
 window.LNL_ARTICLES = [
   {
+    "id": "dog-weight-loss-exercise-plan-uk-2027",
+    "title": "Getting Your Dog Fit in the New Year: Safe Weight Loss, Exercise Plans and Portion Control UK",
+    "slug": "dog-weight-loss-exercise-plan-uk-2027",
+    "category": "health-vet-care",
+    "excerpt": "New Year fitness guide for UK dogs: safe weight loss strategies, tailored exercise plans and portion control tips from vets.",
+    "author": "Loyal &amp; Loved Team",
+    "date": "2026-10-14",
+    "readTime": "9 min read",
+    "featured": false,
+    "heroImage": "images/articles/dog-weight-loss-exercise-plan-uk-2027/hero.png",
+    "thumbnailImage": "images/articles/dog-weight-loss-exercise-plan-uk-2027/hero.png",
+    "affiliateLinks": {
+      "your-pet-nutrition": ""
+    },
+    "publishedAt": "2026-12-24T08:00:06.536Z",
+    "season": "winter"
+  },
+
+  {
     "id": "canicross-running-with-dogs-uk-beginners-guide-2027",
     "title": "Canicross UK: A Beginner's Guide to Running with Your Dog in 2027",
     "slug": "canicross-running-with-dogs-uk-beginners-guide-2027",
