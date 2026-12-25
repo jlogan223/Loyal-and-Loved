@@ -7,6 +7,23 @@
 
 window.LNL_ARTICLES = [
   {
+    "id": "pet-insurance-renewal-premiums-january-uk-2027",
+    "title": "Pet Insurance Renewal UK: Why Premiums Rise in January and How to Compare",
+    "slug": "pet-insurance-renewal-premiums-january-uk-2027",
+    "category": "pet-insurance",
+    "excerpt": "Discover why pet insurance premiums spike each January and learn how to compare policies without losing existing cover.",
+    "author": "Loyal &amp; Loved Team",
+    "date": "2026-10-14",
+    "readTime": "8 min read",
+    "featured": false,
+    "heroImage": "images/articles/pet-insurance-renewal-premiums-january-uk-2027/hero.png",
+    "thumbnailImage": "images/articles/pet-insurance-renewal-premiums-january-uk-2027/hero.png",
+    "affiliateLinks": {},
+    "publishedAt": "2026-12-25T08:00:06.779Z",
+    "season": "winter"
+  },
+
+  {
     "id": "dog-weight-loss-exercise-plan-uk-2027",
     "title": "Getting Your Dog Fit in the New Year: Safe Weight Loss, Exercise Plans and Portion Control UK",
     "slug": "dog-weight-loss-exercise-plan-uk-2027",
