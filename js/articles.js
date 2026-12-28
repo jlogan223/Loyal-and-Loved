@@ -7,6 +7,25 @@
 
 window.LNL_ARTICLES = [
   {
+    "id": "vitamins-supplements-for-dogs-uk-2027",
+    "title": "Vitamins and Supplements for Dogs UK 2027: Which Ones Are Actually Worth It?",
+    "slug": "vitamins-supplements-for-dogs-uk-2027",
+    "category": "health-vet-care",
+    "excerpt": "Joint care, fish oil, probiotics, multivitamins. An honest UK guide to which dog supplements have evidence behind them, and which do not.",
+    "author": "Loyal &amp; Loved Team",
+    "date": "2026-12-13",
+    "readTime": "10 min read",
+    "featured": false,
+    "heroImage": "images/articles/vitamins-supplements-for-dogs-uk-2027/hero.png",
+    "thumbnailImage": "images/articles/vitamins-supplements-for-dogs-uk-2027/hero.png",
+    "affiliateLinks": {
+      "amazon-uk": ""
+    },
+    "publishedAt": "2026-12-28T08:00:06.609Z",
+    "season": "winter"
+  },
+
+  {
     "id": "pet-insurance-renewal-premiums-january-uk-2027",
     "title": "Pet Insurance Renewal UK: Why Premiums Rise in January and How to Compare",
     "slug": "pet-insurance-renewal-premiums-january-uk-2027",
