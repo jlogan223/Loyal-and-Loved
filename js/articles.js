@@ -7,6 +7,25 @@
 
 window.LNL_ARTICLES = [
   {
+    "id": "overweight-cat-weight-loss-plan-uk-2027",
+    "title": "Is Your Cat Overweight? A Safe New Year Weight-Loss Plan for Cats",
+    "slug": "overweight-cat-weight-loss-plan-uk-2027",
+    "category": "health-vet-care",
+    "excerpt": "Around half of UK cats are overweight. How to tell if yours is, and a slow, safe plan to help them lose it in the New Year.",
+    "author": "Loyal &amp; Loved Team",
+    "date": "2026-12-13",
+    "readTime": "9 min read",
+    "featured": false,
+    "heroImage": "images/articles/overweight-cat-weight-loss-plan-uk-2027/hero.png",
+    "thumbnailImage": "images/articles/overweight-cat-weight-loss-plan-uk-2027/hero.png",
+    "affiliateLinks": {
+      "katkin": ""
+    },
+    "publishedAt": "2026-12-29T08:00:06.599Z",
+    "season": "winter"
+  },
+
+  {
     "id": "vitamins-supplements-for-dogs-uk-2027",
     "title": "Vitamins and Supplements for Dogs UK 2027: Which Ones Are Actually Worth It?",
     "slug": "vitamins-supplements-for-dogs-uk-2027",
