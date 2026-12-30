@@ -7,6 +7,24 @@
 
 window.LNL_ARTICLES = [
   {
+    "id": "vet-recommended-dog-treats-uk",
+    "title": "Vet Recommended Dog Treats UK 2026: Healthy Choices Your Dog Will Love",
+    "slug": "vet-recommended-dog-treats-uk",
+    "category": "health-vet-care",
+    "excerpt": "Not all dog treats are created equal. We round up the healthiest, vet-approved options available in the UK for 2026.",
+    "author": "Loyal &amp; Loved Team",
+    "date": "2026-12-13",
+    "readTime": "10 min read",
+    "featured": false,
+    "heroImage": "images/articles/vet-recommended-dog-treats-uk/hero.png",
+    "thumbnailImage": "images/articles/vet-recommended-dog-treats-uk/hero.png",
+    "affiliateLinks": {
+      "viovet": ""
+    },
+    "publishedAt": "2026-12-30T08:00:07.016Z"
+  },
+
+  {
     "id": "overweight-cat-weight-loss-plan-uk-2027",
     "title": "Is Your Cat Overweight? A Safe New Year Weight-Loss Plan for Cats",
     "slug": "overweight-cat-weight-loss-plan-uk-2027",
