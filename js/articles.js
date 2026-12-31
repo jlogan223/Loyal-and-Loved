@@ -7,6 +7,24 @@
 
 window.LNL_ARTICLES = [
   {
+    "id": "cockapoo-breed-guide-uk",
+    "title": "Cockapoo Breed Guide UK 2026: Temperament, Health, Grooming and Costs",
+    "slug": "cockapoo-breed-guide-uk",
+    "category": "breed-guides",
+    "excerpt": "The cockapoo is one of the UK's most popular crossbreeds. Here is everything you need to know before bringing one home.",
+    "author": "Loyal &amp; Loved Team",
+    "date": "2026-09-20",
+    "readTime": "12 min read",
+    "featured": false,
+    "heroImage": "images/articles/cockapoo-breed-guide-uk/hero.png",
+    "thumbnailImage": "images/articles/cockapoo-breed-guide-uk/hero.png",
+    "affiliateLinks": {
+      "viovet": ""
+    },
+    "publishedAt": "2026-12-31T08:00:07.252Z"
+  },
+
+  {
     "id": "vet-recommended-dog-treats-uk",
     "title": "Vet Recommended Dog Treats UK 2026: Healthy Choices Your Dog Will Love",
     "slug": "vet-recommended-dog-treats-uk",
