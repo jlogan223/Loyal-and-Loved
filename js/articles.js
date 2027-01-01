@@ -7,6 +7,22 @@
 
 window.LNL_ARTICLES = [
   {
+    "id": "cost-of-puppy-injections-uk",
+    "title": "Cost of Puppy Injections UK 2026: Vaccination Prices Explained",
+    "slug": "cost-of-puppy-injections-uk",
+    "category": "health-vet-care",
+    "excerpt": "Puppy jabs cost between £30 and £100 per visit at most UK vets. Here is exactly what you will pay and how to reduce the cost legally.",
+    "author": "Loyal &amp; Loved Team",
+    "date": "2026-05-17",
+    "readTime": "10 min read",
+    "featured": false,
+    "heroImage": "images/articles/cost-of-puppy-injections-uk/hero.png",
+    "thumbnailImage": "images/articles/cost-of-puppy-injections-uk/hero.png",
+    "affiliateLinks": {},
+    "publishedAt": "2027-01-01T08:00:06.810Z"
+  },
+
+  {
     "id": "cockapoo-breed-guide-uk",
     "title": "Cockapoo Breed Guide UK 2026: Temperament, Health, Grooming and Costs",
     "slug": "cockapoo-breed-guide-uk",
